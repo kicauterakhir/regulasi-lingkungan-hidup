@@ -1,0 +1,5 @@
+{
+  "name": "Regulasi Lingkungan Hidup",
+  "description": "An application for Indonesian Environmental Supervisors (Pengawas Lingkungan Hidup) to quickly access a database of environmental regulations on the go.",
+  "requestFramePermissions": []
+}
